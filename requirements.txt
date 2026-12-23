@@ -1,0 +1,15 @@
+# Virtual environment Python version is 3.11.9.
+gymnasium==1.4.0
+highway-env==1.12.2
+stable-baselines3==2.9.2
+# The feature environment uses the 2.15.0+cu134 build.
+torch==2.15.0
+
+# Rendering, training logs, and the training progress bar.
+pygame-ce==2.5.8
+tensorboard==2.22.0
+tqdm==4.70.1
+rich==15.0.0
+
+# Required for watch_policy.py --video.
+moviepy>=1.0.0
